@@ -63,8 +63,6 @@ I'm passionate about learning new technologies, solving problems, exploring crea
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eyaalgaba&layout=compact&theme=midnight-purple&hide_border=true&border_radius=12" />
-
 <br/>
 
 <img width="70%" src="https://streak-stats.demolab.com?user=eyaalgaba&theme=midnight-purple&hide_border=true&border_radius=12" />
