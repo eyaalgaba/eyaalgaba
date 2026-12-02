@@ -1,20 +1,105 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Althea Algaba
-======================================================================================================================================
+<div align="center">
 
-UI/UX Desinger | Web Devbeloper | Graphic Artists | Game Designer | IT Graduate.
---------------------------------------------------------------------------------
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:9B72CF,50:C8A2E8,100:E6D5F5&height=200&section=header&text=Althea%20Algaba&fontSize=50&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Developer%20%7C%20Designer%20%7C%20Creative%20Thinker&descSize=16&descAlignY=58" />
 
-I'm a Bachelor of Science in Information Technology graduate from Polytechnic University of the Philippines in Sto. Tomas, Batangas with an interest in web development, software applications, UI/UX design, and database management.
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=500&size=21&duration=3000&pause=1000&color=B78AD6&center=true&vCenter=true&width=650&lines=UI%2FUX+Designer+%F0%9F%8E%A8;Web+Developer+%F0%9F%92%BB;Graphic+Artist+%E2%9C%A8;Game+Designer+%F0%9F%8E%AE;Information+Technology+Graduate+%F0%9F%8E%93" />
 
-I have hands-on experience through academic projects and internship work, where I've contributed to front-end and back-end development, user authentication, CRUD functionality, database-related features, and interface prototyping. I'm passionate about learning new technologies, solving problems, and creating functional, user-friendly digital solutions.
+<br/>
 
-* 🌍  I'm based in Philippines
-* ✉️  You can contact me at [altheaalgaba16@gmail.com](mailto:altheaalgaba16@gmail.com)
+<a href="https://github.com/eyaalgaba">
+<img src="https://komarev.com/ghpvc/?username=eyaalgaba&label=Profile%20Views&color=B78AD6&style=flat-square" />
+</a>
+
+</div>
+
+---
+
+## 💜 About Me
+
+Hi! I'm **Althea Algaba**, an Information Technology graduate from **Polytechnic University of the Philippines – Sto. Tomas, Batangas**.
+
+I'm a creative and tech-oriented individual interested in web development, software applications, UI/UX design, graphic design, and game development.
+
+Through my academic projects and internship experience, I've gained hands-on experience in front-end and back-end development, user authentication, CRUD functionality, database management, and interface prototyping.
+
+I'm passionate about learning new technologies, solving problems, exploring creative ideas, and building functional, user-friendly digital experiences.
+
+- 🌍 Based in the Philippines
+- 🎓 BS Information Technology Graduate
+- 💻 Interested in development and design
+- 🌱 Always learning and improving
+- ✉️ Email: [altheaalgaba16@gmail.com](mailto:altheaalgaba16@gmail.com)
+
+---
+
+## 🛠️ Technologies & Tools
+
+### 💻 Development
 
 <p align="left">
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" alt="Git" title="Git" width="36" height="36" /></a><a href="https://www.php.net/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/php-colored.svg" alt="PHP" title="PHP" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" alt="JavaScript" title="JavaScript" width="36" height="36" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" title="VS Code" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" alt="HTML5" title="HTML5" width="36" height="36" /></a><a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" alt="Bootstrap" title="Bootstrap" width="36" height="36" /></a><a href="https://www.adobe.com/uk/products/photoshop.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/photoshop-colored-dark.svg" alt="Photoshop" title="Photoshop" width="36" height="36" /></a><a href="https://www.adobe.com/uk/products/illustrator.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/illustrator-colored-dark.svg" alt="Illustrator" title="Illustrator" width="36" height="36" /></a><a href="https://www.adobe.com/uk/products/aftereffects.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/aftereffects-colored-dark.svg" alt="After Effects" title="After Effects" width="36" height="36" /></a><a href="https://www.adobe.com/uk/products/premiere.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/premierepro-colored-dark.svg" alt="Premiere Pro" title="Premiere Pro" width="36" height="36" /></a><a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" alt="Figma" title="Figma" width="36" height="36" /></a><a href="https://www.onflow.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/flow-colored.svg" alt="Flow" title="Flow" width="36" height="36" /></a><a href="https://wordpress.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/wordpress-colored.svg" alt="Wordpress" title="Wordpress" width="36" height="36" /></a>
+<a href="https://www.php.net/"><img src="https://skillicons.dev/icons?i=php" height="45" alt="PHP"/></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=javascript" height="45" alt="JavaScript"/></a>
+<a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5"><img src="https://skillicons.dev/icons?i=html" height="45" alt="HTML5"/></a>
+<a href="https://getbootstrap.com/"><img src="https://skillicons.dev/icons?i=bootstrap" height="45" alt="Bootstrap"/></a>
+<a href="https://www.mysql.com/"><img src="https://skillicons.dev/icons?i=mysql" height="45" alt="MySQL"/></a>
+<a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" height="45" alt="Git"/></a>
+<a href="https://code.visualstudio.com/"><img src="https://skillicons.dev/icons?i=vscode" height="45" alt="VS Code"/></a>
+<a href="https://wordpress.com/"><img src="https://skillicons.dev/icons?i=wordpress" height="45" alt="WordPress"/></a>
 </p>
 
-### Socials
+### 🎨 Design & Creative Tools
 
-<p align="left"> <a href="https://www.github.com/eyaalgaba" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a> <a href="https://www.threads.net/@eya_algb" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/threads-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/threads.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/threads.svg" width="32" height="32" alt="Threads" title="Threads" /> </picture> </a> <a href="https://www.linkedin.com/in/Althea Algaba" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" alt="LinkedIn" title="LinkedIn" /> </picture> </a></p>
+<p align="left">
+<a href="https://www.figma.com/"><img src="https://skillicons.dev/icons?i=figma" height="45" alt="Figma"/></a>
+<a href="https://www.adobe.com/products/photoshop.html"><img src="https://skillicons.dev/icons?i=ps" height="45" alt="Photoshop"/></a>
+<a href="https://www.adobe.com/products/illustrator.html"><img src="https://skillicons.dev/icons?i=ai" height="45" alt="Illustrator"/></a>
+<a href="https://www.adobe.com/products/aftereffects.html"><img src="https://skillicons.dev/icons?i=ae" height="45" alt="After Effects"/></a>
+<a href="https://www.adobe.com/products/premiere.html"><img src="https://skillicons.dev/icons?i=pr" height="45" alt="Premiere Pro"/></a>
+</p>
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=eyaalgaba&show_icons=true&theme=midnight-purple&hide_border=true&border_radius=12&count_private=true" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eyaalgaba&layout=compact&theme=midnight-purple&hide_border=true&border_radius=12" />
+
+<br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=eyaalgaba&theme=midnight-purple&hide_border=true&border_radius=12" />
+
+</div>
+
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/eyaalgaba">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.threads.net/@eya_algb">
+<img src="https://img.shields.io/badge/Threads-000000?style=for-the-badge&logo=threads&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/Althea%20Algaba">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:altheaalgaba16@gmail.com">
+<img src="https://img.shields.io/badge/Email-B78AD6?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=17&duration=3500&pause=1000&color=B78AD6&center=true&vCenter=true&width=500&lines=Thanks+for+visiting+my+profile!+%F0%9F%92%9C;Design.+Develop.+Create.+Repeat.+%E2%9C%A8;Keep+learning%2C+keep+growing!+%F0%9F%8C%B7" />
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:9B72CF,50:C8A2E8,100:E6D5F5&height=110&section=footer" />
+
+</div>
